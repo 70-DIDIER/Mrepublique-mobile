@@ -1,4 +1,4 @@
-import { colors } from '@/constants/colors';
+import { colors } from '@/constants/Colors';
 import { register as registerApi } from '@/services/api';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';

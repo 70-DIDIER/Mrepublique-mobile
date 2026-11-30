@@ -19,7 +19,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import MyCarousel from '../../components/carousel';
 import Header from '../../components/header-1';
 import NouveauxSection from '../../components/nouveauxsection';
-import { colors } from '../../constants/colors';
+import { colors } from '../../constants/Colors';
 import { useCart } from '../../context/CartContext';
 import { getRandomDish } from '../../services/api';
 
